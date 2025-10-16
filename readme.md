@@ -56,7 +56,7 @@ blurry-loading/
 
 1. Download or clone this repository:
    ```bash
-   git clone https://github.com/yourusername/blurry-loading.git
+   git clone https://github.com/ott-tech/blurry-loading.git
 
 
 Open the project folder.
@@ -88,5 +88,6 @@ Beginner Frontend Developer | Learning JavaScript
 💡 "Every project, no matter how small, builds confidence."
 
 ## 🕊 License
+
 
 This project is open source and available under the MIT License
