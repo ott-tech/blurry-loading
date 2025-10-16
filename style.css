@@ -1,0 +1,59 @@
+@import url("https://fonts.googleapis.com/css2?family=Ubuntu&display=swap");
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Ubuntu", Arial, Helvetica, sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    margin: 0;
+    height: 100vh;
+}
+
+.bg {
+    background: url("1735635739874.jpg") no-repeat center
+        center/cover ; 
+    position: absolute;
+    width: 100vw;
+    height: 100vh;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: -1;
+}
+
+.loading-container {
+    text-align: center;
+}
+
+.loading-text {
+    color: #a3b1c3;
+    font-size: 50px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    transition: opacity 0.8s ease;
+}
+
+/* Line container/Progress bar */
+.progress-bar {
+    margin: 0 auto;
+    width: 90%;
+    height: 6px;
+    background-color: rgba(255, 255, 255, 0.3);
+    border-radius: 3px;
+    overflow: hidden;
+    transition: opacity 0.8s ease;
+}
+
+.progress {
+    width: 0%;
+    height: 100%;
+    background-color: #00ff7f;
+    box-shadow: 0 0 15px #00ff7f, 0 0 30px #00ff7f;
+    transition: width 0.3s ease;
+}
